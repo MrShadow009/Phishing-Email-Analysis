@@ -1,0 +1,71 @@
+📧 Phishing Email Analysis Report (Kali Linux)
+
+🎯 Task: Identify phishing indicators in a suspicious email sample.
+🛠️ Environment: Kali Linux
+
+------------------------------------------------------------
+🔹 STEP 1: View raw phishing email content
+------------------------------------------------------------
+📥 Input:
+Email saved as `phishing_email.eml`
+
+📤 Command:
+cat phishing_email.eml
+
+🖥️ Output:
+From: "PayPal Support" <alert@secure-paypal.com>
+To: victim@example.com
+Subject: Immediate action required – Account suspended!
+...
+
+------------------------------------------------------------
+🔹 STEP 2: Check sender domain authenticity
+------------------------------------------------------------
+📤 Command:
+whois secure-paypal.com
+
+🖥️ Output:
+No match for domain "SECURE-PAYPAL.COM"
+
+📌 Result: Fake domain not registered by PayPal
+
+------------------------------------------------------------
+🔹 STEP 3: Analyze email headers using online tools
+------------------------------------------------------------
+Tool: https://mxtoolbox.com/EmailHeaders.aspx
+
+Findings:
+- SPF: FAIL (sender not authorized)
+- DKIM: FAIL (no signature)
+- Return-Path: suspicious subdomain
+- X-Mailer: Generic mailer (often used in spam/phishing)
+
+------------------------------------------------------------
+🔹 STEP 4: Hover over embedded links (or extract using script)
+------------------------------------------------------------
+🔗 Shown URL: https://paypal.com/verify
+Actual URL: http://malicious-redirect.in/fake-login
+
+📌 Result: Mismatched URLs
+
+------------------------------------------------------------
+🔹 STEP 5: Identify urgency or fear in email content
+------------------------------------------------------------
+📝 Message Body:
+"Your account has been suspended due to suspicious activity. Click the link below to restore access within 24 hours."
+
+📌 Result: Urgent language—a known phishing tactic
+
+------------------------------------------------------------
+🔹 STEP 6: Summary of Phishing Indicators
+------------------------------------------------------------
+✅ Spoofed sender domain
+✅ Mismatched hyperlinks
+✅ Fake urgency & fear tactics
+✅ Invalid SPF/DKIM header results
+✅ Generic greeting and typos
+✅ Unofficial sender domain
+
+------------------------------------------------------------
+🎯 Outcome:
+Phishing characteristics clearly identified. The email should not be trusted. Such emails must be reported and deleted.
