@@ -1,4 +1,4 @@
-# 🛡️ Phishing Email Analysis — Cybersecurity Internship Project
+# 🛡️ Phishing Email Analysis
 
 > **Author:** Janaka Tejeswar Valluru  
 > **Domain:** Cybersecurity  
@@ -77,10 +77,11 @@ Feel free to ⭐ star this repo if you find it useful for your learning journey 
 
 ## 📎 Related Links
 
+
 - 🔗 [Email Header Analyzer - MXToolbox](https://mxtoolbox.com/EmailHeaders.aspx)
 - 🔐 [Google Safe Browsing Lookup](https://transparencyreport.google.com/safe-browsing/search)
 - 📚 [Phishing Email Examples - OpenPhish](https://openphish.com/)
 
 ---
 
-> Made with 💻 on Kali Linux | Internship by Elevate Labs
+> Made with 💻 on Kali Linux
